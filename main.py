@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "That bug was not shipped; it was released into the wild as open-plan debugging, and now thousands of users are helping us find it."
+LINE = "I did not ship a bug. I crowdsourced QA to everyone you have ever emailed, and engagement is through the roof."
 
 
 def main():
